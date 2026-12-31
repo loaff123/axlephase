@@ -1,0 +1,21 @@
+✔ textbook geometry and unrounded equilibrium (4.033594ms)
+✔ exact inclusive interval endpoints and one-point hit (0.359384ms)
+✔ single axle analytic peak and miss (0.20845ms)
+✔ grid touching only supports (0.241739ms)
+✔ fractional vertex can be missed by every origin (0.133969ms)
+✔ partial entry with negative translation (0.453794ms)
+✔ coincident support events, extremes (3.226375ms)
+✔ preview closes at the same origin (9.518697ms)
+✔ plot support equilibrium (0.950232ms)
+✔ reject forged lowest value even with genuine sample (0.784847ms)
+✔ validate dimensions and loads (0.366084ms)
+✔ editor and strict file parsing (0.687381ms)
+✔ CLI byte limits, CSV and stdin (246.464811ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 346.840038

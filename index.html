@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AxlePhase</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <div class="brand">
+          <svg viewBox="0 0 46 32" width="44" aria-hidden="true">
+            <path d="M1 4h44v5H1zM4 28L14 12l10 16zm21 0 8-16 10 16z" fill="currentColor" /></svg
+          >AxlePhase
+        </div>
+        <div class="line">
+          <button id="open"></button><input type="file" id="file" hidden accept=".json" /><button
+            id="save"
+          ></button
+          ><button id="csv"></button><button id="lang"></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro line">
+        <div>
+          <h1 id="title"></h1>
+          <p id="desc"></p>
+        </div>
+        <div class="line">
+          <label
+            ><span id="caseLabel"></span>
+            <select id="preset">
+              <option value="demo"></option>
+              <option value="single"></option>
+              <option value="convoy"></option>
+              <option value="" disabled></option></select></label
+          ><button id="edit"></button>
+        </div>
+      </div>
+      <div id="alert" role="alert"></div>
+      <button id="restore" hidden></button>
+      <div id="results">
+        <div id="controls" class="line">
+          <span id="summary"></span>
+          <label
+            ><span id="stepLabel"></span> <input type="number" id="step" min="1" required
+          /></label>
+          <button id="apply"></button><span id="pending" role="status" hidden></span
+          ><button id="halve"></button>
+        </div>
+        <div class="work">
+          <section class="blueprint">
+            <div class="line">
+              <h2 id="drawing"></h2>
+              <span id="on"></span>
+            </div>
+            <svg id="beam" role="img" viewBox="0 0 720 253" preserveAspectRatio="none"></svg>
+            <div class="line reactions">
+              <span id="left"></span><span id="length"></span><span id="right"></span>
+            </div>
+            <div class="line scrub">
+              <label for="position" id="move"></label><output id="place"></output>
+            </div>
+            <input type="range" id="position" step="1" />
+            <div class="line"><span id="section"></span><strong id="moment"></strong></div>
+          </section>
+          <section class="cards" aria-live="polite">
+            <h2 id="compare"></h2>
+            <button id="peak"></button><button id="chosen"></button><button id="worst"></button>
+          </section>
+        </div>
+        <section class="audit">
+          <div class="line">
+            <h2 id="inspect"></h2>
+            <label
+              ><span id="threshold"></span>
+              <select id="target">
+                <option>90</option>
+                <option>95</option>
+                <option selected>99</option>
+                <option>99.9</option>
+                <option>100</option>
+              </select>
+              %</label
+            >
+          </div>
+          <p id="hint"></p>
+          <div class="line metrics"><strong id="rate"></strong><span id="loss"></span></div>
+          <p id="axis"></p>
+          <svg id="trace" viewBox="0 0 1000 124" preserveAspectRatio="none" role="img"></svg>
+          <div id="bar"></div>
+          <input type="range" id="phase" min="0" step="1" />
+          <div class="line ticks"><span>0 mm</span><span id="end"></span></div>
+          <div class="line">
+            <label
+              ><span id="phaseLabel"></span>
+              <input type="number" id="origin" min="0" required /> µm</label
+            ><button id="snap"></button><button id="reject"></button>
+          </div>
+          <details>
+            <summary id="intervals"></summary>
+            <p id="ranges"></p>
+          </details>
+        </section>
+        <details class="notes">
+          <summary id="details"></summary>
+          <div id="loads"></div>
+          <p id="method"></p>
+        </details>
+      </div>
+      <footer>
+        <p id="notice"></p>
+        <a
+          id="book"
+          href="https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_(Udoeyo)/01%3A_Chapters/1.09%3A_Influence_Lines_for_Statically_Determinate_Structures"
+        ></a>
+        · <a href="./LICENSE">MIT</a>
+      </footer>
+    </main>
+    <dialog id="editor">
+      <form id="form">
+        <h2 id="editTitle"></h2>
+        <label
+          ><span id="spanLabel"></span>
+          <input type="number" id="span" min="1" max="100000" required
+        /></label>
+        <p id="rules"></p>
+        <label for="data" id="columns"></label>
+        <textarea id="data" rows="8" spellcheck="false" required></textarea>
+        <div id="invalid" role="alert"></div>
+        <div class="line">
+          <button type="button" id="cancel"></button><button id="commit"></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
