@@ -1,5 +1,7 @@
 # AxlePhase
 
+[Open AxlePhase](https://loaff123.github.io/axlephase/) · [简体中文](#简体中文)
+
 A 4 m sampling grid finds **435 kN·m** on a 16 m span when the first axle starts at the left support. Shift the grid by 3.166155 m and its highest reading falls to **415.887 kN·m**. The continuous peak is **451.416 kN·m** in both cases.
 
 AxlePhase checks how much a stepped analysis can miss. It solves for the continuous peak over the whole crossing and the whole beam, then finds the worst grid origin to a resolution of 1 µm. It includes vehicles longer than the span, partial entry and exit, and separate groups of axles. The example uses the loads in [Udoeyo, Structural Analysis, example 9.14](https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_(Udoeyo)/01%3A_Chapters/1.09%3A_Influence_Lines_for_Statically_Determinate_Structures). The sampling step is an illustrative choice.
